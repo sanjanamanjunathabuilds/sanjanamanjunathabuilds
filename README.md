@@ -21,7 +21,6 @@ I'm passionate about software development, Machine Learning, Artificial Intellig
 ## 💼 Internship & Certifications
 
 - ☁️ Cloud Computing Internship – TATStrive
-- 📜 Cloud Computing Internship Certificate – TATStrive
 
 ---
 
