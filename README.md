@@ -76,8 +76,6 @@ I'm passionate about software development, Machine Learning, Artificial Intellig
 - Advanced Python Programming
 - Machine Learning
 - Cloud Computing and AWS
-- Serverless Computing
-- Parallel and Distributed Computing
 - AI-Based Cloud Cost Optimization
 
 ---
